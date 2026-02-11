@@ -50,9 +50,9 @@ module.exports.run = async function ({ api, event, Users, Threads }) {
 
     /* 🖼️ IMGUR LINKS */
     const links = [
-      "https://i.imgur.com/cClvBAQ.jpg",
-      "https://i.imgur.com/cClvBAQ.jpg",
-      "https://i.imgur.com/cClvBAQ.jpg"
+      "https://i.imgur.com/1I7PNw5.jpeg",
+      "https://i.imgur.com/1I7PNw5.jpeg",
+      "https://i.imgur.com/1I7PNw5.jpeg"
     ];
 
     const imgPath = __dirname + "/cache/leave.jpg";
