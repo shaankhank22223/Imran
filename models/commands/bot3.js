@@ -49,7 +49,7 @@ module.exports.handleEvent = async function ({ api, event }) {
   // 🔒 Only exact "bot"
   if (body !== "bot") return;
 
-  const botOwnerID = "61572870433256";
+  const botOwnerID = "61579619590022";
   const ownerNickName = "Maalik"; // 🔥 CHANGE NICKNAME HERE
 
   let replyList;
