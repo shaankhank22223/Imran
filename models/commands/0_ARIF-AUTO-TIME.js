@@ -29,7 +29,7 @@ function getTimeMessage() {
 ✰ 𝗗𝗔𝗧𝗘 ➪ ${date} 📆
 ✰ 𝗗𝗔𝗬 ➪ ${day} ⏳
 
-✦••★ 𝗔𝗥𝗜𝗙💖𝗕𝗔𝗕𝗨 ★••✦`;
+✦••★ 𝐊𝐇𝐀𝐍💖𝐒𝐀𝐇𝐀𝐁 ★••✦`;
 }
 
 module.exports.onLoad = () => {
